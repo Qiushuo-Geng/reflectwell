@@ -27,6 +27,8 @@ def main() -> None:
             "total": report["total"],
             "correct": report["correct"],
             "cross_validation": report["cross_validation"],
+            "per_category": report["per_category"],
+            "confusion": report["confusion"],
         },
         "sample_classification": result,
     }

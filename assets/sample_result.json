@@ -13,6 +13,73 @@
       ],
       "mean": 0.8667,
       "total": 120
+    },
+    "per_category": {
+      "childcare": {
+        "support": 4,
+        "predicted_as": 3,
+        "correct": 2,
+        "precision": 0.6667,
+        "recall": 0.5
+      },
+      "elder_care": {
+        "support": 4,
+        "predicted_as": 5,
+        "correct": 4,
+        "precision": 0.8,
+        "recall": 1.0
+      },
+      "food_aid": {
+        "support": 4,
+        "predicted_as": 4,
+        "correct": 4,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "housing_relief": {
+        "support": 4,
+        "predicted_as": 4,
+        "correct": 4,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "mental_health": {
+        "support": 4,
+        "predicted_as": 3,
+        "correct": 3,
+        "precision": 1.0,
+        "recall": 0.75
+      },
+      "utility_relief": {
+        "support": 4,
+        "predicted_as": 5,
+        "correct": 4,
+        "precision": 0.8,
+        "recall": 1.0
+      }
+    },
+    "confusion": {
+      "food_aid": {
+        "food_aid": 4
+      },
+      "mental_health": {
+        "childcare": 1,
+        "mental_health": 3
+      },
+      "housing_relief": {
+        "housing_relief": 4
+      },
+      "elder_care": {
+        "elder_care": 4
+      },
+      "childcare": {
+        "childcare": 2,
+        "utility_relief": 1,
+        "elder_care": 1
+      },
+      "utility_relief": {
+        "utility_relief": 4
+      }
     }
   },
   "sample_classification": {
