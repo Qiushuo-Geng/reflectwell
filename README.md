@@ -17,7 +17,7 @@ People facing hardship often do not know which service to contact: food aid, men
 - **Multi-turn dialogue** — sessions persist in memory; a follow-up can pick a candidate category or add more detail, and the history is rendered in the web UI.
 - **Bundled sample resource guide** — each category ships with sample listings (name, phone, description) that must be replaced with verified local services before real use.
 - **Three interfaces** — an interactive `chat`, a single-shot CLI `classify`, and an offline stdlib web demo with no external CDN, fonts, or APIs.
-- **Deterministic evaluation split** — 20% of the corpus is held out for evaluation; 28 unit tests cover tokenization, classification, resources, dialogue sessions, and web smoke paths.
+- **Deterministic evaluation split** — 20% of the corpus is held out for evaluation; 31 unit tests cover tokenization, classification, held-out accuracy, cross-validation, per-category precision/recall and the confusion matrix, resources, dialogue sessions, and web smoke paths.
 
 ## Quick start
 

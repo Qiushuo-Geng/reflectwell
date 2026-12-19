@@ -21,8 +21,8 @@ library only, offline). They back the Devpost project page under the
 | `02-cli-housing.txt` | `PYTHONPATH=. python3 -m reflectwell classify "Cannot pay rent this month and need shelter"` |
 | `03-cli-elder-care.txt` | `PYTHONPATH=. python3 -m reflectwell classify "My elderly parent needs help with meals and daily chores"` |
 | `04-clarify-dialogue.txt` | Engine session: vague statement -> clarification options -> follow-up that commits to a category. |
-| `05-evaluation.json` | Held-out split report: 21/24 correct (87.5%) on the bundled demo corpus. |
-| `06-test-suite.txt` | Full unittest run: 28 tests, OK. |
+| `05-evaluation.json` | Held-out split report: 21/24 correct (87.5%) plus 5-fold cross-validation mean 0.867 on the bundled demo corpus. |
+| `06-test-suite.txt` | Full unittest run: 31 tests, OK. |
 
 ## Architecture
 

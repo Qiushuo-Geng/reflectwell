@@ -85,8 +85,43 @@ class ReflectWellEngine:
             "total": total,
             "correct": correct,
             "cross_validation": self._cross_validation(),
+            "per_category": self._per_category_metrics(details),
+            "confusion": self._confusion_matrix(details),
             "details": details,
         }
+
+    @staticmethod
+    def _confusion_matrix(details: list[dict]) -> dict[str, dict[str, int]]:
+        """True label -> predicted label -> count, over the evaluation split."""
+        confusion: dict[str, dict[str, int]] = {}
+        for item in details:
+            true = item["label"]
+            pred = item["predicted"]
+            confusion.setdefault(true, {})
+            confusion[true][pred] = confusion[true].get(pred, 0) + 1
+        return confusion
+
+    @staticmethod
+    def _per_category_metrics(details: list[dict]) -> dict[str, dict]:
+        """Per-category support, precision, recall, and false-prediction counts."""
+        labels = sorted({item["label"] for item in details})
+        metrics: dict[str, dict] = {}
+        for label in labels:
+            true_pos = sum(
+                1 for d in details if d["label"] == label and d["predicted"] == label
+            )
+            pred_pos = sum(1 for d in details if d["predicted"] == label)
+            support = sum(1 for d in details if d["label"] == label)
+            precision = round(true_pos / pred_pos, 4) if pred_pos else 0.0
+            recall = round(true_pos / support, 4) if support else 0.0
+            metrics[label] = {
+                "support": support,
+                "predicted_as": pred_pos,
+                "correct": true_pos,
+                "precision": precision,
+                "recall": recall,
+            }
+        return metrics
 
     # ------------------------------------------------------------------
     # Single-shot classification

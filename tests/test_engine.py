@@ -38,6 +38,32 @@ class TestEngine(unittest.TestCase):
             f"CV mean {cv['mean']} below {MIN_EVAL_ACCURACY}",
         )
 
+    def test_per_category_metrics_present_and_valid(self):
+        report = self.engine.evaluate()
+        per_category = report["per_category"]
+        self.assertEqual(set(per_category), VALID_CATEGORIES)
+        for label, metrics in per_category.items():
+            self.assertGreaterEqual(metrics["support"], 0)
+            self.assertGreaterEqual(metrics["precision"], 0.0)
+            self.assertLessEqual(metrics["precision"], 1.0)
+            self.assertGreaterEqual(metrics["recall"], 0.0)
+            self.assertLessEqual(metrics["recall"], 1.0)
+            self.assertEqual(
+                metrics["correct"],
+                sum(
+                    1
+                    for d in report["details"]
+                    if d["label"] == label and d["predicted"] == label
+                ),
+            )
+
+    def test_confusion_matrix_sums_to_total(self):
+        report = self.engine.evaluate()
+        confusion = report["confusion"]
+        counted = sum(
+            count for row in confusion.values() for count in row.values()
+        )
+        self.assertEqual(counted, report["total"])
     def test_classify_food_statement(self):
         result = self.engine.classify("I cannot afford groceries and the fridge is empty")
         self.assertEqual(result["category"], "food_aid")
