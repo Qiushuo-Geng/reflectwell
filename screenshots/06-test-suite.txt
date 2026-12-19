@@ -24,11 +24,23 @@ test_all_categories_present (test_resources.TestResourceGuide.test_all_categorie
 test_entries_have_required_fields (test_resources.TestResourceGuide.test_entries_have_required_fields) ... ok
 test_get_resources_unknown_category_empty (test_resources.TestResourceGuide.test_get_resources_unknown_category_empty) ... ok
 test_get_homepage (test_webapp.TestWebApp.test_get_homepage) ... ok
+/opt/python3.12/lib/python3.12/unittest/suite.py:107: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=1, proto=0, laddr=('127.0.0.1', 38441)>
+  for index, test in enumerate(self):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
 test_post_clarify_then_pick_option (test_webapp.TestWebApp.test_post_clarify_then_pick_option) ... ok
+/opt/python3.12/lib/python3.12/unittest/suite.py:107: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=1, proto=0, laddr=('127.0.0.1', 33217)>
+  for index, test in enumerate(self):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
 test_post_empty_statement_refuses_gracefully (test_webapp.TestWebApp.test_post_empty_statement_refuses_gracefully) ... ok
+/opt/python3.12/lib/python3.12/unittest/suite.py:107: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=1, proto=0, laddr=('127.0.0.1', 42729)>
+  for index, test in enumerate(self):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
 test_post_matches_resource (test_webapp.TestWebApp.test_post_matches_resource) ... ok
+/opt/python3.12/lib/python3.12/unittest/suite.py:84: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=1, proto=0, laddr=('127.0.0.1', 34025)>
+  return self.run(*args, **kwds)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
 
 ----------------------------------------------------------------------
-Ran 29 tests in 2.516s
+Ran 29 tests in 1.896s
 
 OK

@@ -85,6 +85,7 @@ repo/
 │   ├── build_corpus.py   # Regenerates data/corpus.jsonl and resources.json
 │   └── export_assets.py  # Exports assets/sample_result.json and sample_dialogue.md
 ├── assets/               # Bundled sample outputs and architecture diagram
+├── screenshots/          # Browser captures and refreshed terminal records
 ├── scripts/              # Run / test / demo shell scripts (executable)
 ├── prompts/README.md     # Decision-policy location map (no LLM prompts used)
 ├── tests/                # Unit tests (unittest, stdlib)
