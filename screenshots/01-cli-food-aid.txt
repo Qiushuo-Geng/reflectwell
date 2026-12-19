@@ -1,0 +1,9 @@
+Status: matched — Here are resources that match your situation.
+Category: Food & groceries (food_aid) confidence 79%
+Possible matches:
+  - Food & groceries (79%): Food banks, free meals, groceries, pantry and baby formula support.
+  - Childcare & early learning (7%): Daycare, after-school care, nursery, playgroups and childcare subsidies.
+  - Utility & bill relief (5%): Help with electricity, gas, water, internet, phone bills and deposits.
+  * Community Food Pantry (sample listing) [555-0101]: Free groceries, canned goods, bread, and baby formula; check opening hours locally.
+  * Neighborhood Meal Program (sample listing) [555-0102]: Hot breakfast and dinner at the community center; meal delivery for homebound residents.
+Note: ReflectWell is a referral support tool, not medical, legal, or financial advice. The listings shown are sample entries; verify current availability and eligibility with local services. In an emergency, contact local emergency services.

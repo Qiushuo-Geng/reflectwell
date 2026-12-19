@@ -1,0 +1,4 @@
+# ReflectWell uses only the Python 3.11+ standard library.
+# The classifier (TF-IDF + Naive Bayes) is implemented from scratch, so no
+# third-party ML packages, API keys, or downloads are required.
+# This file is intentionally left empty.

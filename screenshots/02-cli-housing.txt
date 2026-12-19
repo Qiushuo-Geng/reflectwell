@@ -1,0 +1,9 @@
+Status: matched — Here are resources that match your situation.
+Category: Housing & shelter (housing_relief) confidence 98%
+Possible matches:
+  - Housing & shelter (98%): Shelter beds, motel vouchers, rent and eviction relief, transitional housing.
+  - Childcare & early learning (0%): Daycare, after-school care, nursery, playgroups and childcare subsidies.
+  - Elder & senior care (0%): In-home senior care, respite, caregiver support, mobility and meal help.
+  * Emergency Shelter Navigation (sample listing) [555-0105]: Shelter beds, motel vouchers, and transitional housing referrals; tenant-rights advice.
+  * Rent Relief Clinic (sample listing) [555-0106]: Help with rent arrears, eviction notices, and affordable housing applications.
+Note: ReflectWell is a referral support tool, not medical, legal, or financial advice. The listings shown are sample entries; verify current availability and eligibility with local services. In an emergency, contact local emergency services.

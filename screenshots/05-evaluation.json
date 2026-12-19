@@ -1,0 +1,162 @@
+{
+  "accuracy": 0.875,
+  "total": 24,
+  "correct": 21,
+  "cross_validation": {
+    "folds": [
+      0.9167,
+      0.875,
+      0.8333,
+      0.8333,
+      0.875
+    ],
+    "mean": 0.8667,
+    "total": 120
+  },
+  "details": [
+    {
+      "text": "Need an emergency food parcel for a family of four",
+      "label": "food_aid",
+      "predicted": "food_aid",
+      "correct": true
+    },
+    {
+      "text": "Need baby formula and cereal from a food aid program",
+      "label": "food_aid",
+      "predicted": "food_aid",
+      "correct": true
+    },
+    {
+      "text": "We ran out of rice and bread and cannot restock before payday",
+      "label": "food_aid",
+      "predicted": "food_aid",
+      "correct": true
+    },
+    {
+      "text": "Need groceries for an elderly neighbor who cannot carry bags",
+      "label": "food_aid",
+      "predicted": "food_aid",
+      "correct": true
+    },
+    {
+      "text": "Burning out from school and work and need mental health support",
+      "label": "mental_health",
+      "predicted": "childcare",
+      "correct": false
+    },
+    {
+      "text": "Depression makes it hard to leave the house; online counseling options",
+      "label": "mental_health",
+      "predicted": "mental_health",
+      "correct": true
+    },
+    {
+      "text": "Constant worry makes it hard to breathe and I need someone to talk to",
+      "label": "mental_health",
+      "predicted": "mental_health",
+      "correct": true
+    },
+    {
+      "text": "Feeling lonely and withdrawn; peer support meeting nearby",
+      "label": "mental_health",
+      "predicted": "mental_health",
+      "correct": true
+    },
+    {
+      "text": "Rising rent is pushing us out; rental assistance programs",
+      "label": "housing_relief",
+      "predicted": "housing_relief",
+      "correct": true
+    },
+    {
+      "text": "Behind on rent and lease payments; legal aid for eviction relief",
+      "label": "housing_relief",
+      "predicted": "housing_relief",
+      "correct": true
+    },
+    {
+      "text": "Eviction paperwork served; tenant advice and emergency shelter",
+      "label": "housing_relief",
+      "predicted": "housing_relief",
+      "correct": true
+    },
+    {
+      "text": "Lease ended and I need transitional housing options",
+      "label": "housing_relief",
+      "predicted": "housing_relief",
+      "correct": true
+    },
+    {
+      "text": "Elderly relative lives alone; meal delivery and check-in services",
+      "label": "elder_care",
+      "predicted": "elder_care",
+      "correct": true
+    },
+    {
+      "text": "Senior with limited mobility; home modifications or accessibility aids",
+      "label": "elder_care",
+      "predicted": "elder_care",
+      "correct": true
+    },
+    {
+      "text": "Looking after my father who walks slowly and needs meals delivered",
+      "label": "elder_care",
+      "predicted": "elder_care",
+      "correct": true
+    },
+    {
+      "text": "Caregiver exhaustion; support group and short-term respite stay",
+      "label": "elder_care",
+      "predicted": "elder_care",
+      "correct": true
+    },
+    {
+      "text": "Preschool slots and early childhood education options nearby",
+      "label": "childcare",
+      "predicted": "childcare",
+      "correct": true
+    },
+    {
+      "text": "Unemployed parent seeking free or subsidized nursery placement",
+      "label": "childcare",
+      "predicted": "childcare",
+      "correct": true
+    },
+    {
+      "text": "Need daycare for a one-year-old while I attend job interviews",
+      "label": "childcare",
+      "predicted": "utility_relief",
+      "correct": false
+    },
+    {
+      "text": "Inclusive care for a child with extra support needs",
+      "label": "childcare",
+      "predicted": "elder_care",
+      "correct": false
+    },
+    {
+      "text": "Rent plus utilities is too high; low-income energy subsidies",
+      "label": "utility_relief",
+      "predicted": "utility_relief",
+      "correct": true
+    },
+    {
+      "text": "Single parent behind on gas and electric; charity utility grants",
+      "label": "utility_relief",
+      "predicted": "utility_relief",
+      "correct": true
+    },
+    {
+      "text": "Heating bill unpaid in winter; energy grant to avoid disconnection",
+      "label": "utility_relief",
+      "predicted": "utility_relief",
+      "correct": true
+    },
+    {
+      "text": "Deposit required to reconnect power; connection assistance",
+      "label": "utility_relief",
+      "predicted": "utility_relief",
+      "correct": true
+    }
+  ]
+}

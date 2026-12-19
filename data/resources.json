@@ -1,0 +1,74 @@
+{
+  "food_aid": [
+    {
+      "name": "Community Food Pantry (sample listing)",
+      "phone": "555-0101",
+      "description": "Free groceries, canned goods, bread, and baby formula; check opening hours locally."
+    },
+    {
+      "name": "Neighborhood Meal Program (sample listing)",
+      "phone": "555-0102",
+      "description": "Hot breakfast and dinner at the community center; meal delivery for homebound residents."
+    }
+  ],
+  "mental_health": [
+    {
+      "name": "Free Counseling Line (sample listing)",
+      "phone": "555-0103",
+      "description": "Confidential peer support and referrals to low-cost therapy. In immediate danger, call emergency services."
+    },
+    {
+      "name": "Youth & Family Wellbeing Group (sample listing)",
+      "phone": "555-0104",
+      "description": "Peer support groups and short-term counseling for students and families."
+    }
+  ],
+  "housing_relief": [
+    {
+      "name": "Emergency Shelter Navigation (sample listing)",
+      "phone": "555-0105",
+      "description": "Shelter beds, motel vouchers, and transitional housing referrals; tenant-rights advice."
+    },
+    {
+      "name": "Rent Relief Clinic (sample listing)",
+      "phone": "555-0106",
+      "description": "Help with rent arrears, eviction notices, and affordable housing applications."
+    }
+  ],
+  "elder_care": [
+    {
+      "name": "In-Home Senior Care Service (sample listing)",
+      "phone": "555-0107",
+      "description": "Help with bathing, meals, medication reminders, and companionship for older adults."
+    },
+    {
+      "name": "Caregiver Respite Program (sample listing)",
+      "phone": "555-0108",
+      "description": "Short-term relief for caregivers, senior day programs, and mobility-aid referrals."
+    }
+  ],
+  "childcare": [
+    {
+      "name": "Subsidized Daycare Directory (sample listing)",
+      "phone": "555-0109",
+      "description": "Licensed daycare, after-school clubs, and childcare subsidy applications."
+    },
+    {
+      "name": "Early Learning Playgroup (sample listing)",
+      "phone": "555-0110",
+      "description": "Playgroups and preschool slots for young children; inclusive placements for disabled kids."
+    }
+  ],
+  "utility_relief": [
+    {
+      "name": "Low-Income Energy Assistance (sample listing)",
+      "phone": "555-0111",
+      "description": "Grants toward heating, electricity, water, and internet bills; shut-off prevention plans."
+    },
+    {
+      "name": "Utility Deposit & Connection Aid (sample listing)",
+      "phone": "555-0112",
+      "description": "Help with deposits, prepaid meter top-ups, and low-efficiency appliance replacement programs."
+    }
+  ]
+}

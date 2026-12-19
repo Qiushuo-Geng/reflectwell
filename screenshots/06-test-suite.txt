@@ -1,0 +1,34 @@
+test_match_food_by_synonym (test_dialogue.TestCategoryMatching.test_match_food_by_synonym) ... ok
+test_match_nothing_when_no_overlap (test_dialogue.TestCategoryMatching.test_match_nothing_when_no_overlap) ... ok
+test_clarify_then_choice_commits_to_category (test_dialogue.TestDialogueSession.test_clarify_then_choice_commits_to_category) ... ok
+test_continue_without_choice_reclassifies_combined (test_dialogue.TestDialogueSession.test_continue_without_choice_reclassifies_combined) ... ok
+test_history_persists_across_turns (test_dialogue.TestDialogueSession.test_history_persists_across_turns) ... ok
+test_start_session_returns_id_and_history (test_dialogue.TestDialogueSession.test_start_session_returns_id_and_history) ... ok
+test_unknown_session_id_starts_new_session (test_dialogue.TestDialogueSession.test_unknown_session_id_starts_new_session) ... ok
+test_alternatives_sorted (test_engine.TestEngine.test_alternatives_sorted) ... ok
+test_clarify_on_vague_statement (test_engine.TestEngine.test_clarify_on_vague_statement) ... ok
+test_classify_childcare_statement (test_engine.TestEngine.test_classify_childcare_statement) ... ok
+test_classify_elder_statement (test_engine.TestEngine.test_classify_elder_statement) ... ok
+test_classify_food_statement (test_engine.TestEngine.test_classify_food_statement) ... ok
+test_confidence_and_margin_fields (test_engine.TestEngine.test_confidence_and_margin_fields) ... ok
+test_cross_validation_meets_threshold (test_engine.TestEngine.test_cross_validation_meets_threshold) ... ok
+test_evaluation_accuracy_meets_threshold (test_engine.TestEngine.test_evaluation_accuracy_meets_threshold) ... ok
+test_predicted_label_valid (test_engine.TestEngine.test_predicted_label_valid) ... ok
+test_refused_on_empty_statement (test_engine.TestEngine.test_refused_on_empty_statement) ... ok
+test_confidence_range (test_nlp.TestClassifier.test_confidence_range) ... ok
+test_predict_separates_classes (test_nlp.TestClassifier.test_predict_separates_classes) ... ok
+test_unseen_tokens_do_not_crash (test_nlp.TestClassifier.test_unseen_tokens_do_not_crash) ... ok
+test_empty_input (test_nlp.TestTokenize.test_empty_input) ... ok
+test_lowercase_strip_stopwords (test_nlp.TestTokenize.test_lowercase_strip_stopwords) ... ok
+test_all_categories_present (test_resources.TestResourceGuide.test_all_categories_present) ... ok
+test_entries_have_required_fields (test_resources.TestResourceGuide.test_entries_have_required_fields) ... ok
+test_get_resources_unknown_category_empty (test_resources.TestResourceGuide.test_get_resources_unknown_category_empty) ... ok
+test_get_homepage (test_webapp.TestWebApp.test_get_homepage) ... ok
+test_post_clarify_then_pick_option (test_webapp.TestWebApp.test_post_clarify_then_pick_option) ... ok
+test_post_empty_statement_refuses_gracefully (test_webapp.TestWebApp.test_post_empty_statement_refuses_gracefully) ... ok
+test_post_matches_resource (test_webapp.TestWebApp.test_post_matches_resource) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.516s
+
+OK

@@ -1,0 +1,95 @@
+{
+  "evaluation": {
+    "accuracy": 0.875,
+    "total": 24,
+    "correct": 21,
+    "cross_validation": {
+      "folds": [
+        0.9167,
+        0.875,
+        0.8333,
+        0.8333,
+        0.875
+      ],
+      "mean": 0.8667,
+      "total": 120
+    }
+  },
+  "sample_classification": {
+    "statement": "I can't afford groceries this week and the fridge is empty",
+    "category": "food_aid",
+    "category_label": "Food & groceries",
+    "confidence": 0.7858,
+    "margin": 0.714,
+    "status": "matched",
+    "message": "Here are resources that match your situation.",
+    "alternatives": [
+      {
+        "label": "childcare",
+        "confidence": 0.0718
+      },
+      {
+        "label": "utility_relief",
+        "confidence": 0.0485
+      },
+      {
+        "label": "housing_relief",
+        "confidence": 0.0315
+      },
+      {
+        "label": "elder_care",
+        "confidence": 0.0314
+      },
+      {
+        "label": "mental_health",
+        "confidence": 0.0311
+      }
+    ],
+    "resources": [
+      {
+        "name": "Community Food Pantry (sample listing)",
+        "phone": "555-0101",
+        "description": "Free groceries, canned goods, bread, and baby formula; check opening hours locally."
+      },
+      {
+        "name": "Neighborhood Meal Program (sample listing)",
+        "phone": "555-0102",
+        "description": "Hot breakfast and dinner at the community center; meal delivery for homebound residents."
+      }
+    ],
+    "options": [
+      {
+        "key": "food_aid",
+        "label": "Food & groceries",
+        "description": "Food banks, free meals, groceries, pantry and baby formula support.",
+        "confidence": 0.7858
+      },
+      {
+        "key": "childcare",
+        "label": "Childcare & early learning",
+        "description": "Daycare, after-school care, nursery, playgroups and childcare subsidies.",
+        "confidence": 0.0718
+      },
+      {
+        "key": "utility_relief",
+        "label": "Utility & bill relief",
+        "description": "Help with electricity, gas, water, internet, phone bills and deposits.",
+        "confidence": 0.0485
+      }
+    ],
+    "runner_up_category": "childcare",
+    "runner_up_resources": [
+      {
+        "name": "Subsidized Daycare Directory (sample listing)",
+        "phone": "555-0109",
+        "description": "Licensed daycare, after-school clubs, and childcare subsidy applications."
+      },
+      {
+        "name": "Early Learning Playgroup (sample listing)",
+        "phone": "555-0110",
+        "description": "Playgroups and preschool slots for young children; inclusive placements for disabled kids."
+      }
+    ],
+    "disclaimer": "ReflectWell is a referral support tool, not medical, legal, or financial advice. The listings shown are sample entries; verify current availability and eligibility with local services. In an emergency, contact local emergency services."
+  }
+}

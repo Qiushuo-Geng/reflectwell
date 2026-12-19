@@ -1,0 +1,10 @@
+User: I am having a rough time and need some help please
+Assistant: I'm not completely sure which kind of help fits best. Could you choose one of these?
+  option: Mental health & counseling — Counseling, therapy, crisis lines, peer and emotional support.
+  option: Utility & bill relief — Help with electricity, gas, water, internet, phone bills and deposits.
+  option: Childcare & early learning — Daycare, after-school care, nursery, playgroups and childcare subsidies.
+
+User: I need groceries and food
+Assistant: Here are resources that match your situation. Food & groceries confidence 49%
+  resource: Community Food Pantry (sample listing) 555-0101: Free groceries, canned goods, bread, and baby formula; check opening hours locally.
+  resource: Neighborhood Meal Program (sample listing) 555-0102: Hot breakfast and dinner at the community center; meal delivery for homebound residents.

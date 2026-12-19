@@ -1,0 +1,120 @@
+{"text": "I can't afford groceries this week and the fridge is almost empty", "label": "food_aid"}
+{"text": "We ran out of food before payday and need free meals for the kids", "label": "food_aid"}
+{"text": "Looking for a food bank near me that gives out canned goods and bread", "label": "food_aid"}
+{"text": "My benefits don't cover enough groceries and we are skipping lunch", "label": "food_aid"}
+{"text": "Need an emergency food parcel for a family of four", "label": "food_aid"}
+{"text": "Where can I get free breakfast and dinner during the month?", "label": "food_aid"}
+{"text": "Fresh produce distribution near our neighborhood, please", "label": "food_aid"}
+{"text": "I'm unemployed and cannot pay for meals; any food pantry open today", "label": "food_aid"}
+{"text": "Kids are hungry and there is nothing to eat at home", "label": "food_aid"}
+{"text": "Need baby formula and cereal from a food aid program", "label": "food_aid"}
+{"text": "Cooking at home has become too expensive; community kitchen options", "label": "food_aid"}
+{"text": "We need a food voucher to cover basic groceries this month", "label": "food_aid"}
+{"text": "Struggling to buy enough rice, beans, and milk for the household", "label": "food_aid"}
+{"text": "Local soup kitchen or meal delivery for someone unable to shop", "label": "food_aid"}
+{"text": "We ran out of rice and bread and cannot restock before payday", "label": "food_aid"}
+{"text": "Food bank opening hours near my neighborhood, please", "label": "food_aid"}
+{"text": "No money left for groceries; any free meal program this weekend", "label": "food_aid"}
+{"text": "Single parent stretching benefits to cover enough fruit and dairy", "label": "food_aid"}
+{"text": "Fresh food pantry or community garden produce available", "label": "food_aid"}
+{"text": "Need groceries for an elderly neighbor who cannot carry bags", "label": "food_aid"}
+{"text": "I feel constantly anxious and overwhelmed and cannot sleep at night", "label": "mental_health"}
+{"text": "My mood has been very low for weeks and I don't see a way out", "label": "mental_health"}
+{"text": "Need free counseling or therapy for stress after losing my job", "label": "mental_health"}
+{"text": "I get panic attacks and want someone to talk to", "label": "mental_health"}
+{"text": "Burning out from school and work and need mental health support", "label": "mental_health"}
+{"text": "Going through grief after a loss and need emotional counseling", "label": "mental_health"}
+{"text": "I feel isolated and lonely; looking for peer support groups", "label": "mental_health"}
+{"text": "Stress and irritability are hurting my relationships; help available?", "label": "mental_health"}
+{"text": "Need crisis line because I am having thoughts of self-harm", "label": "mental_health"}
+{"text": "Depression makes it hard to leave the house; online counseling options", "label": "mental_health"}
+{"text": "Work anxiety keeps me up; I need affordable therapy and a counselor", "label": "mental_health"}
+{"text": "A teenager in the family is withdrawn and anxious; youth counseling services", "label": "mental_health"}
+{"text": "I'm burnt out and need someone to listen without judgment", "label": "mental_health"}
+{"text": "Want mindfulness or peer group for emotional wellbeing", "label": "mental_health"}
+{"text": "Constant worry makes it hard to breathe and I need someone to talk to", "label": "mental_health"}
+{"text": "I've been feeling down and hopeless for weeks; low-cost counseling", "label": "mental_health"}
+{"text": "Panic attacks at night; looking for therapy that doesn't cost much", "label": "mental_health"}
+{"text": "Grief after losing a close relative; emotional support group", "label": "mental_health"}
+{"text": "Burned out studying; student counseling or wellbeing drop-in", "label": "mental_health"}
+{"text": "Feeling lonely and withdrawn; peer support meeting nearby", "label": "mental_health"}
+{"text": "We are facing eviction and need emergency housing help", "label": "housing_relief"}
+{"text": "Cannot pay rent this month and risk becoming homeless", "label": "housing_relief"}
+{"text": "Looking for a shelter or temporary accommodation for my family", "label": "housing_relief"}
+{"text": "Lease was terminated; where can we stay tonight?", "label": "housing_relief"}
+{"text": "Rising rent is pushing us out; rental assistance programs", "label": "housing_relief"}
+{"text": "Laid off and behind on housing costs; emergency shelter beds", "label": "housing_relief"}
+{"text": "Living in an unsafe place and need help moving to stable housing", "label": "housing_relief"}
+{"text": "Need emergency motel vouchers for a family with young children", "label": "housing_relief"}
+{"text": "Homeless after a breakup and seeking transitional housing", "label": "housing_relief"}
+{"text": "Behind on rent and lease payments; legal aid for eviction relief", "label": "housing_relief"}
+{"text": "Foreclosure worries; affordable housing support nearby", "label": "housing_relief"}
+{"text": "Without a stable address; housing navigation and shelter services", "label": "housing_relief"}
+{"text": "Couch surfing for months; looking for subsidized housing options", "label": "housing_relief"}
+{"text": "Eviction notice received; tenant rights and emergency shelter", "label": "housing_relief"}
+{"text": "Eviction paperwork served; tenant advice and emergency shelter", "label": "housing_relief"}
+{"text": "Can't make rent this month; rental assistance application", "label": "housing_relief"}
+{"text": "Looking for a place to stay tonight after being locked out", "label": "housing_relief"}
+{"text": "Motel voucher needed for a family with small children", "label": "housing_relief"}
+{"text": "Couch surfing with friends; affordable long-term housing help", "label": "housing_relief"}
+{"text": "Lease ended and I need transitional housing options", "label": "housing_relief"}
+{"text": "My elderly parent needs help with bathing, meals, and daily chores", "label": "elder_care"}
+{"text": "Grandmother has trouble walking and needs home care services", "label": "elder_care"}
+{"text": "Looking for a senior day program or respite care for our elder", "label": "elder_care"}
+{"text": "Dad has memory issues; who provides in-home care for dementia", "label": "elder_care"}
+{"text": "Elderly relative lives alone; meal delivery and check-in services", "label": "elder_care"}
+{"text": "Need transportation help for a senior going to medical visits", "label": "elder_care"}
+{"text": "Mom is frail; assisted living options and caregiver support groups", "label": "elder_care"}
+{"text": "My grandfather needs help managing medications and appointments", "label": "elder_care"}
+{"text": "Caregiving for an aging spouse is exhausting; respite care", "label": "elder_care"}
+{"text": "Senior with limited mobility; home modifications or accessibility aids", "label": "elder_care"}
+{"text": "Looking for elder abuse protection or welfare checks", "label": "elder_care"}
+{"text": "Aunt living alone falls often; falls prevention and home care", "label": "elder_care"}
+{"text": "Need caregiver training for looking after an older relative", "label": "elder_care"}
+{"text": "Senior isolation; friendly visitor programs for elders", "label": "elder_care"}
+{"text": "Looking after my father who walks slowly and needs meals delivered", "label": "elder_care"}
+{"text": "Grandma needs someone to help with washing and dressing each day", "label": "elder_care"}
+{"text": "Dementia care at home; respite for the main caregiver", "label": "elder_care"}
+{"text": "Elderly mother alone; daily check-in calls and meal delivery", "label": "elder_care"}
+{"text": "Senior rides to doctor appointments and pharmacy visits", "label": "elder_care"}
+{"text": "Caregiver exhaustion; support group and short-term respite stay", "label": "elder_care"}
+{"text": "I need affordable childcare so I can go back to work", "label": "childcare"}
+{"text": "Looking for after-school care for my primary-school kids", "label": "childcare"}
+{"text": "Struggling to find daycare for a toddler", "label": "childcare"}
+{"text": "Need emergency babysitting for a few days; any childcare subsidies", "label": "childcare"}
+{"text": "Preschool slots and early childhood education options nearby", "label": "childcare"}
+{"text": "My kids have no care during the summer holidays; camps or clubs", "label": "childcare"}
+{"text": "Looking for a licensed childcare center close to home", "label": "childcare"}
+{"text": "Need school pickup help and homework supervision for children", "label": "childcare"}
+{"text": "Family with infants; breastfeeding-friendly daycare and nursery referral", "label": "childcare"}
+{"text": "Unemployed parent seeking free or subsidized nursery placement", "label": "childcare"}
+{"text": "Childcare costs consume most of my paycheck; financial aid", "label": "childcare"}
+{"text": "Need weekend care for kids while working shifts", "label": "childcare"}
+{"text": "Disabled child; specialized inclusive childcare services", "label": "childcare"}
+{"text": "Looking for playgroups and early learning groups for young kids", "label": "childcare"}
+{"text": "Need daycare for a one-year-old while I attend job interviews", "label": "childcare"}
+{"text": "After-school pickup and homework help for two school-age kids", "label": "childcare"}
+{"text": "Nursery placement subsidy for a single parent returning to work", "label": "childcare"}
+{"text": "Emergency babysitter for a couple of days this week", "label": "childcare"}
+{"text": "Playgroup for a toddler and early years learning options", "label": "childcare"}
+{"text": "Inclusive care for a child with extra support needs", "label": "childcare"}
+{"text": "Electricity bill is overdue and I risk having the power cut off", "label": "utility_relief"}
+{"text": "Cannot afford heating costs this winter; energy assistance programs", "label": "utility_relief"}
+{"text": "Water and gas bills are unpaid; emergency utility relief", "label": "utility_relief"}
+{"text": "Need help paying internet bills so my child can attend online class", "label": "utility_relief"}
+{"text": "Rent plus utilities is too high; low-income energy subsidies", "label": "utility_relief"}
+{"text": "Shut-off notice received for electricity; payment plans available", "label": "utility_relief"}
+{"text": "Looking for weatherization or home energy efficiency support", "label": "utility_relief"}
+{"text": "Phone bill unpaid and I need a working line for job applications", "label": "utility_relief"}
+{"text": "Medical device at home runs on power; assistance keeping utilities on", "label": "utility_relief"}
+{"text": "Single parent behind on gas and electric; charity utility grants", "label": "utility_relief"}
+{"text": "Need financial assistance for home cooling during a heat wave", "label": "utility_relief"}
+{"text": "Solar or low-cost appliance programs for low-income households", "label": "utility_relief"}
+{"text": "Utility deposits are unaffordable; connection fee assistance", "label": "utility_relief"}
+{"text": "Prepaid meter credit ran out; emergency top-up support", "label": "utility_relief"}
+{"text": "Heating bill unpaid in winter; energy grant to avoid disconnection", "label": "utility_relief"}
+{"text": "Electricity shut-off notice; payment plan or charity grant", "label": "utility_relief"}
+{"text": "Struggling to pay water and sewer charges this month", "label": "utility_relief"}
+{"text": "Internet bill overdue so my child can attend online lessons", "label": "utility_relief"}
+{"text": "Phone credit ran out; need a working number for job applications", "label": "utility_relief"}
+{"text": "Deposit required to reconnect power; connection assistance", "label": "utility_relief"}

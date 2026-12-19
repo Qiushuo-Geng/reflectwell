@@ -1,0 +1,9 @@
+Status: matched — Here are resources that match your situation.
+Category: Elder & senior care (elder_care) confidence 76%
+Possible matches:
+  - Elder & senior care (76%): In-home senior care, respite, caregiver support, mobility and meal help.
+  - Food & groceries (9%): Food banks, free meals, groceries, pantry and baby formula support.
+  - Childcare & early learning (5%): Daycare, after-school care, nursery, playgroups and childcare subsidies.
+  * In-Home Senior Care Service (sample listing) [555-0107]: Help with bathing, meals, medication reminders, and companionship for older adults.
+  * Caregiver Respite Program (sample listing) [555-0108]: Short-term relief for caregivers, senior day programs, and mobility-aid referrals.
+Note: ReflectWell is a referral support tool, not medical, legal, or financial advice. The listings shown are sample entries; verify current availability and eligibility with local services. In an emergency, contact local emergency services.
