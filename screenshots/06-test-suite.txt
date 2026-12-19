@@ -31,6 +31,6 @@ test_post_empty_statement_refuses_gracefully (test_webapp.TestWebApp.test_post_e
 test_post_matches_resource (test_webapp.TestWebApp.test_post_matches_resource) ... ok
 
 ----------------------------------------------------------------------
-Ran 31 tests in 0.831s
+Ran 31 tests in 1.582s
 
 OK

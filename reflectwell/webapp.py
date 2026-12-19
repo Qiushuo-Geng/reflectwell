@@ -163,7 +163,10 @@ class Handler(BaseHTTPRequestHandler):
         self._render("", "", None)
 
     def do_POST(self) -> None:
-        length = int(self.headers.get("Content-Length", 0))
+        try:
+            length = int(self.headers.get("Content-Length", 0))
+        except (TypeError, ValueError):
+            length = 0
         form = parse_qs(self.rfile.read(length).decode("utf-8"))
         session_id = (form.get("session_id") or [""])[0].strip()
         choice = (form.get("choice") or [""])[0].strip()

@@ -9,13 +9,18 @@ from reflectwell.webapp import Handler
 
 
 class TestWebApp(unittest.TestCase):
+    def tearDown(self):
+        self.server.shutdown()
+        self.server.server_close()
+        self.server_thread.join(timeout=5)
+
     def setUp(self):
         self.server = HTTPServer(("127.0.0.1", 0), Handler)
         self.port = self.server.server_address[1]
-        threading.Thread(target=self.server.serve_forever, daemon=True).start()
-
-    def tearDown(self):
-        self.server.shutdown()
+        self.server_thread = threading.Thread(
+            target=self.server.serve_forever, daemon=True
+        )
+        self.server_thread.start()
 
     def _request(self, body: str | None = None, form: dict | None = None):
         conn = http.client.HTTPConnection("127.0.0.1", self.port, timeout=5)

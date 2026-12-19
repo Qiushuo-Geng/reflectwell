@@ -21,7 +21,7 @@ People facing hardship often do not know which service to contact: food aid, men
 
 ## Quick start
 
-Requirements: Python 3.11 or newer. No `pip install` step is needed.
+Requirements: Python 3.11 or newer (the bundled suite was last run on Python 3.12). No `pip install` step is needed; the package uses only the standard library.
 
 ```bash
 # From the repo/ directory
@@ -121,7 +121,27 @@ repo/
 
 ## Limits and disclaimer
 
-ReflectWell is a **referral support tool, not medical, legal, or financial advice**. The sample listings are placeholders; verify current availability and eligibility with local services before any real-world use. The current model is English-only and works best on short, direct statements. Sessions are kept in memory only and are wiped on restart. In an emergency, contact local emergency services.
+ReflectWell is an **offline demonstration prototype** and a **referral support tool, not medical, legal, or financial advice**. It does **not** guarantee a correct referral: the model may misclassify, and uncertain cases should be escalated to a human navigator or a verified local directory rather than relied on directly.
+
+- **Placeholder listings.** The sample name/phone/description entries in `data/resources.json` are placeholders that have not been field-verified; they must be replaced with verified local services (current availability, eligibility, opening hours) before any real-world use.
+- **Gate thresholds are demo-scale.** The confidence gate (`MIN_CONFIDENCE = 0.45`) and top-1/top-2 margin gate (`MIN_MARGIN = 0.12`) were tuned on the bundled 120-statement demo corpus; they have not been validated on real-world traffic. The clarification dialogue is a single-turn state machine, not a human agent.
+- **Evaluation scope.** The 21/24 (87.5%) held-out accuracy and 0.867 cross-validation mean reflect only this small demo corpus; they are not a real-world performance estimate. The model is English-only, works best on short direct statements, and cannot handle longer narratives, negation, or multilingual input reliably.
+- **Session memory.** Sessions are kept in memory only and are wiped on restart; there is no account system, persistence, or external database.
+- In an emergency, contact local emergency services.
+
+## Project materials
+
+| Material | Location | Notes |
+|---|---|---|
+| Application code | `reflectwell/` | CLI, engine, NLP, categories, resources, offline stdlib web demo |
+| Test suite | `tests/` | 31 unittest cases (tokenization, classification, gating, evaluation, dialogue, resources, web smoke paths) |
+| Bundled data | `data/corpus.jsonl`, `data/resources.json` | 120 labelled synthetic statements (6 categories × 20); 2 placeholder listings per category |
+| Screenshots & evidence | `screenshots/` | Web/CLI captures, evaluation JSON, test-suite transcript, architecture SVG |
+| Sample assets | `assets/` | Sample classification result, dialogue transcript, architecture notes |
+| Reproducibility tooling | `tools/`, `scripts/` | Corpus/asset regeneration scripts and run/test shell scripts |
+| Demo video | `../demo_video/reflectwell_demo.mp4` | Local offline recording of the real code (83 s); not part of this repository |
+| Git history backup | `../git_bundle/reflectwell.bundle` | Full repository history bundle; restore with `git clone <bundle>` |
+| Documentation | `README.md`, `prompts/`, `LICENSE` | Reproducibility notes, decision-policy map, MIT license |
 
 ## License
 

@@ -67,7 +67,7 @@ def match_category_by_answer(answer: str, candidates: list[str]) -> str | None:
 
     Returns the candidate key with the most synonym hits, or None if no match.
     """
-    tokens = set(answer.lower().split())
+    tokens = set((answer or "").lower().split())
     best_key: str | None = None
     best_score = 0
     for key in candidates:

@@ -41,7 +41,12 @@ _TOKEN_RE = re.compile(r"[a-z0-9]+")
 
 
 def tokenize(text: str) -> list[str]:
-    """Lowercase, split on non-alphanumerics, drop stopwords and 1-char tokens."""
+    """Lowercase, split on non-alphanumerics, drop stopwords and 1-char tokens.
+
+    Non-string input (None, numbers, ...) is treated as an empty statement.
+    """
+    if not isinstance(text, str):
+        text = ""
     tokens = _TOKEN_RE.findall(text.lower())
     return [
         t for t in tokens
