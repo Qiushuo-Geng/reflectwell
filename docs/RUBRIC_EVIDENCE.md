@@ -193,7 +193,7 @@ written depth is bounded by a student hackathon scope.
 
 ## Sponsor prizes note
 
-Named sponsor prizes (e.g. The Vixentio Prize, Best Use of Atomphon, The
-Atomphon Prize, OxCode subscriptions for the top three) are **sponsor
+Named sponsor prizes (e.g. The Vixentio Prize, Best Use of Adaption, The
+Adaption Prize, OxCode subscriptions for the top three) are **sponsor
 awards**, not rubric dimensions; they do not change the five equal-weighted
 judging criteria above.
